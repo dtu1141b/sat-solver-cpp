@@ -189,10 +189,4 @@ Q.......
 - Better benchmark suite
 - CSV export for performance comparisons
 
-## Resume wording
 
-**DPLL-Based SAT Solver for Constraint Satisfaction Problems — C++**
-
-- Implemented a Boolean SAT solver in C++ with DIMACS CNF parsing, recursive DPLL search, unit propagation, pure literal elimination, and branching heuristics.
-- Designed CNF encodings for Sudoku, N-Queens, and graph coloring, reducing classic constraint-satisfaction problems to Boolean satisfiability.
-- Benchmarked solver performance across varying problem sizes, tracking variables, clauses, decisions, unit propagations, and runtime.
